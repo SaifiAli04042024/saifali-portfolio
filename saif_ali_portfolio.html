@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saif Ali – Mechanical Engineer | UET Peshawar</title>
+<meta name="description" content="Saif Ali – Mechanical Engineering student at UET Peshawar. CNC Operator, CAD/CAM & FEA enthusiast. International ASME award winner. ANSYS, SolidWorks, AutoCAD.">
+<meta name="keywords" content="Saif Ali, Mechanical Engineer, UET Peshawar, ANSYS, SolidWorks, FEA, CNC, CAD CAM, ASME, Pakistan">
+<meta property="og:title" content="Saif Ali – Mechanical Engineer">
+<meta property="og:description" content="International award-winning ME student | ANSYS · SolidWorks · CNC | UET Peshawar Class of 2027">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0a0a;
+  --surface:#111111;
+  --surface2:#1a1a1a;
+  --accent:#e8c04a;
+  --text:#f0ede6;
+  --muted:#888880;
+  --border:#2a2a2a;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;overflow-x:hidden}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.2rem 3rem;display:flex;align-items:center;justify-content:space-between;background:rgba(10,10,10,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:3px;color:var(--accent);text-decoration:none}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:0.85rem;letter-spacing:1.5px;text-transform:uppercase;transition:color 0.2s}
+.nav-links a:hover{color:var(--text)}
+.nav-hamburger{display:none;background:none;border:none;color:var(--text);font-size:1.4rem;cursor:pointer}
+
+.hero{min-height:100vh;display:flex;align-items:center;padding:6rem 3rem 3rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-20%;right:-10%;width:60%;height:120%;background:radial-gradient(ellipse,rgba(232,192,74,0.05) 0%,transparent 70%);pointer-events:none}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(232,192,74,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(232,192,74,0.03) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.hero-content{max-width:780px;position:relative;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:1.5rem}
+.hero-tag::before{content:'';width:24px;height:1px;background:var(--accent)}
+.hero-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(5rem,12vw,10rem);line-height:0.9;letter-spacing:2px;margin-bottom:0.5rem}
+.hero-name span{color:var(--accent)}
+.hero-title{font-size:1.05rem;color:var(--muted);font-weight:300;margin-bottom:2rem;max-width:560px}
+.hero-cgpa{display:inline-flex;align-items:center;gap:1rem;margin-bottom:2.5rem;padding:0.8rem 1.5rem;border:1px solid var(--border);background:var(--surface)}
+.hero-cgpa strong{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--accent)}
+.hero-cgpa span{font-size:0.8rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{padding:0.75rem 2rem;font-size:0.85rem;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;cursor:pointer;border:none;transition:all 0.2s;font-family:'DM Sans',sans-serif;display:inline-block}
+.btn-primary{background:var(--accent);color:#0a0a0a;font-weight:500}
+.btn-primary:hover{background:#f0cc5a}
+.btn-outline{background:transparent;color:var(--text);border:1px solid var(--border)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+
+.awards-bar{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.5rem 3rem;display:flex;gap:2.5rem;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.award-item{display:flex;align-items:center;gap:1rem;white-space:nowrap;flex-shrink:0}
+.award-rank{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--accent);line-height:1}
+.award-info span{display:block;font-size:0.68rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+.award-info strong{font-size:0.82rem;color:var(--text)}
+.award-divider{width:1px;height:40px;background:var(--border);flex-shrink:0}
+
+section{padding:5rem 3rem}
+.section-label{font-size:0.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:0.75rem;display:flex;align-items:center;gap:12px}
+.section-label::after{content:'';flex:1;max-width:60px;height:1px;background:var(--accent)}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;margin-bottom:3rem}
+
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);margin-bottom:2.5rem}
+.skill-block{background:var(--bg);padding:2rem;transition:background 0.2s}
+.skill-block:hover{background:var(--surface)}
+.skill-block i{font-size:1.5rem;color:var(--accent);margin-bottom:1rem;display:block}
+.skill-block h3{font-size:0.9rem;font-weight:500;margin-bottom:0.5rem}
+.skill-block p{font-size:0.8rem;color:var(--muted);line-height:1.5}
+
+.tools-row{display:flex;flex-wrap:wrap;gap:0.5rem}
+.tool-tag{padding:0.4rem 0.9rem;font-size:0.75rem;letter-spacing:1px;text-transform:uppercase;background:var(--surface2);color:var(--muted);border:1px solid var(--border);transition:all 0.2s;cursor:default}
+.tool-tag:hover{border-color:var(--accent);color:var(--accent)}
+
+.exp-list{display:flex;flex-direction:column;gap:0}
+.exp-item{display:grid;grid-template-columns:1fr auto;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--border);transition:padding-left 0.2s}
+.exp-item:hover{padding-left:1rem}
+.exp-header{display:flex;align-items:flex-start;gap:1rem}
+.exp-dot{width:8px;height:8px;background:var(--accent);margin-top:8px;flex-shrink:0}
+.exp-role{font-weight:500;font-size:1rem;margin-bottom:0.2rem}
+.exp-org{font-size:0.85rem;color:var(--accent)}
+.exp-desc{font-size:0.82rem;color:var(--muted);margin-top:0.75rem;line-height:1.6;max-width:600px}
+.exp-date{font-size:0.72rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;white-space:nowrap;text-align:right;padding-top:4px}
+
+.competitions-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--border)}
+.comp-card{background:var(--surface);padding:2rem;transition:background 0.2s;position:relative;overflow:hidden}
+.comp-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--border);transition:background 0.2s}
+.comp-card:hover::before{background:var(--accent)}
+.comp-card:hover{background:var(--surface2)}
+.comp-pos{font-family:'Bebas Neue',sans-serif;font-size:3.5rem;line-height:1;color:var(--accent);margin-bottom:0.5rem}
+.comp-name{font-size:0.85rem;font-weight:500;margin-bottom:0.3rem}
+.comp-org{font-size:0.75rem;color:var(--muted)}
+
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.contact-intro{font-size:1rem;color:var(--muted);font-weight:300;margin-bottom:2rem}
+.contact-links{display:flex;flex-direction:column;gap:1rem}
+.contact-link{display:flex;align-items:center;gap:1rem;padding:1rem 1.5rem;border:1px solid var(--border);text-decoration:none;color:var(--text);transition:all 0.2s}
+.contact-link:hover{border-color:var(--accent);background:var(--surface)}
+.contact-link i{color:var(--accent);font-size:1.1rem;width:20px;text-align:center}
+.contact-link span{font-size:0.85rem}
+.contact-link strong{display:block;font-size:0.7rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+.education-block{padding:2rem;border:1px solid var(--border);background:var(--surface2)}
+.edu-school{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;color:var(--text);line-height:1.1}
+.edu-degree{font-size:0.85rem;color:var(--accent);margin-top:0.3rem}
+.edu-year{font-size:0.75rem;color:var(--muted);margin-top:0.2rem}
+
+footer{padding:2rem 3rem;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer p{font-size:0.75rem;color:var(--muted);letter-spacing:1px}
+footer .footer-logo{font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--border)}
+
+@media(max-width:768px){
+  .nav{padding:1rem 1.5rem}
+  .nav-links{display:none;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(10,10,10,0.98);padding:1.5rem;gap:1rem;border-bottom:1px solid var(--border)}
+  .nav-links.open{display:flex}
+  .nav-hamburger{display:block}
+  .hero{padding:5rem 1.5rem 3rem}
+  .awards-bar{padding:1.5rem}
+  section{padding:3rem 1.5rem}
+  .contact-layout{grid-template-columns:1fr}
+  footer{flex-direction:column;text-align:center}
+  .exp-item{grid-template-columns:1fr;gap:0.5rem}
+  .exp-date{text-align:left}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo" href="#">SA</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#skills" onclick="closeNav()">Skills</a></li>
+    <li><a href="#experience" onclick="closeNav()">Experience</a></li>
+    <li><a href="#competitions" onclick="closeNav()">Awards</a></li>
+    <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" onclick="toggleNav()" aria-label="Menu">
+    <i class="fas fa-bars"></i>
+  </button>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Mechanical Engineer · UET Peshawar</div>
+    <h1 class="hero-name">SAIF<br><span>ALI</span></h1>
+    <p class="hero-title">CAD/CAM & FEA Enthusiast · CNC Operator Trainee at PCSIR · International Award-Winning Engineer · ANSYS · SolidWorks · Robotics</p>
+    <div class="hero-cgpa">
+      <strong>3.62</strong>
+      <span>CGPA<br>Class of 2027</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      <a href="#experience" class="btn btn-outline">View Experience</a>
+    </div>
+  </div>
+</section>
+
+<div class="awards-bar">
+  <div class="award-item">
+    <div class="award-rank">1ST</div>
+    <div class="award-info">
+      <span>International · ASME EFX 2026</span>
+      <strong>Remote Waste Collection Device</strong>
+    </div>
+  </div>
+  <div class="award-divider"></div>
+  <div class="award-item">
+    <div class="award-rank">3RD</div>
+    <div class="award-info">
+      <span>International · ASME "I Am 3D" 2026</span>
+      <strong>High-Performance 3D Printed Rover</strong>
+    </div>
+  </div>
+  <div class="award-divider"></div>
+  <div class="award-item">
+    <div class="award-rank">4TH</div>
+    <div class="award-info">
+      <span>International · ASME EFX 2025</span>
+      <strong>Automated Ball Sorting Machine</strong>
+    </div>
+  </div>
+  <div class="award-divider"></div>
+  <div class="award-item">
+    <div class="award-rank">5TH</div>
+    <div class="award-info">
+      <span>National · NDBFC-19 · GIKI 2025</span>
+      <strong>Twin Boom Drone</strong>
+    </div>
+  </div>
+</div>
+
+<section id="skills">
+  <div class="section-label">Expertise</div>
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-block">
+      <i class="fas fa-drafting-compass"></i>
+      <h3>CAD / Modeling</h3>
+      <p>SolidWorks Parts & Assemblies, AutoCAD 2D/3D, technical drawing interpretation</p>
+    </div>
+    <div class="skill-block">
+      <i class="fas fa-wave-square"></i>
+      <h3>Simulation & FEA</h3>
+      <p>ANSYS Mechanical, Finite Element Analysis, stress & strain optimization</p>
+    </div>
+    <div class="skill-block">
+      <i class="fas fa-cogs"></i>
+      <h3>CNC Machining</h3>
+      <p>G-code programming, CAM toolpath generation, machine setup & calibration</p>
+    </div>
+    <div class="skill-block">
+      <i class="fas fa-robot"></i>
+      <h3>Robotics</h3>
+      <p>Arduino programming, 360° radars, line-follower robots, autonomous systems</p>
+    </div>
+    <div class="skill-block">
+      <i class="fas fa-atom"></i>
+      <h3>Material Science</h3>
+      <p>Metallographic testing, hardness testing, UTM stress-strain analysis</p>
+    </div>
+    <div class="skill-block">
+      <i class="fas fa-project-diagram"></i>
+      <h3>Project Management</h3>
+      <p>Team coordination, Trello, Slack, technical report writing & documentation</p>
+    </div>
+  </div>
+  <div class="tools-row">
+    <span class="tool-tag">SolidWorks</span>
+    <span class="tool-tag">ANSYS</span>
+    <span class="tool-tag">AutoCAD</span>
+    <span class="tool-tag">CAM Programming</span>
+    <span class="tool-tag">G-Code</span>
+    <span class="tool-tag">FEA</span>
+    <span class="tool-tag">Arduino</span>
+    <span class="tool-tag">C++</span>
+    <span class="tool-tag">Laser Cutting</span>
+    <span class="tool-tag">Fiber Glass</span>
+    <span class="tool-tag">MRO</span>
+    <span class="tool-tag">Trello</span>
+    <span class="tool-tag">Slack</span>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--surface)">
+  <div class="section-label">Career</div>
+  <h2 class="section-title">Experience</h2>
+  <div class="exp-list">
+    <div class="exp-item">
+      <div>
+        <div class="exp-header">
+          <div class="exp-dot"></div>
+          <div>
+            <div class="exp-role">CNC Machining & CAD/CAM Trainee</div>
+            <div class="exp-org">PCSIR Peshawar · NAVTTC Program</div>
+            <div class="exp-desc">6-month government skill development program. Gained hands-on CNC machining, G-code programming, CAM toolpath generation and precision part manufacturing. Also trained in SolidWorks and AutoCAD for 2D/3D design.</div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-date">Feb 2025<br>Jul 2025</div>
+    </div>
+    <div class="exp-item">
+      <div>
+        <div class="exp-header">
+          <div class="exp-dot"></div>
+          <div>
+            <div class="exp-role">Mechanical Engineering Intern</div>
+            <div class="exp-org">Pakistan Aeronautical Complex (PAC) Kamra · Mirage Rebuild Factory</div>
+            <div class="exp-desc">8-week internship at the Mirage Rebuild Factory. Assisted in inspection and assembly of jet engines including Dassault Mirage, F100 (F-16), and Allison T56 (C-130). Gained exposure to aerospace MRO, fuel systems, and quality control processes.</div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-date">Sep 2025<br>Oct 2025</div>
+    </div>
+    <div class="exp-item">
+      <div>
+        <div class="exp-header">
+          <div class="exp-dot"></div>
+          <div>
+            <div class="exp-role">Mechanical Engineering Intern</div>
+            <div class="exp-org">Marks-Razmak Industries · Peshawar</div>
+            <div class="exp-desc">Rotation across CNC & lathe machining, fibre glass manufacturing, and automotive fitting shop. Learned die & mold manufacturing, fibre mat processing, and vehicle modification including ambulance interior fitting.</div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-date">Jul 2025</div>
+    </div>
+    <div class="exp-item">
+      <div>
+        <div class="exp-header">
+          <div class="exp-dot"></div>
+          <div>
+            <div class="exp-role">Mechanical Engineering Intern</div>
+            <div class="exp-org">MAC CNC & Laser Cutting Pvt. Ltd. · Abbottabad</div>
+            <div class="exp-desc">Operated wood router CNC and laser cutting machines. Learned cutting parameter selection, CAD-to-machine file conversion, and precision digital fabrication processes.</div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-date">Aug 2025</div>
+    </div>
+    <div class="exp-item">
+      <div>
+        <div class="exp-header">
+          <div class="exp-dot"></div>
+          <div>
+            <div class="exp-role">Project Management Intern</div>
+            <div class="exp-org">Skills4U / Pakistan Career Fair</div>
+            <div class="exp-desc">Enhanced technical report writing and project management skills. Worked with Trello and Slack for team coordination and workflow management in a professional environment.</div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-date">Jun – Jul 2025</div>
+    </div>
+    <div class="exp-item">
+      <div>
+        <div class="exp-header">
+          <div class="exp-dot"></div>
+          <div>
+            <div class="exp-role">Research & Technical Writing Intern</div>
+            <div class="exp-org">Press Network of Pakistan · Islamabad</div>
+            <div class="exp-desc">Conducted research, wrote and edited articles, applied APA/IEEE referencing standards. Strengthened analytical writing and scientific communication skills.</div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-date">Sep – Oct 2024</div>
+    </div>
+  </div>
+</section>
+
+<section id="competitions">
+  <div class="section-label">Recognition</div>
+  <h2 class="section-title">Competitions & Awards</h2>
+  <div class="competitions-grid">
+    <div class="comp-card">
+      <div class="comp-pos">1ST</div>
+      <div class="comp-name">ASME EFX 2026 · International</div>
+      <div class="comp-org">Remote-operated waste collection device · UET Peshawar</div>
+    </div>
+    <div class="comp-card">
+      <div class="comp-pos">3RD</div>
+      <div class="comp-name">ASME "I Am 3D" 2026 · International</div>
+      <div class="comp-org">High-performance 3D-printed rover</div>
+    </div>
+    <div class="comp-card">
+      <div class="comp-pos">4TH</div>
+      <div class="comp-name">ASME EFX 2025 · International</div>
+      <div class="comp-org">Automated ball sorting machine · UET Lahore</div>
+    </div>
+    <div class="comp-card">
+      <div class="comp-pos">5TH</div>
+      <div class="comp-name">NDBFC-19 National 2025</div>
+      <div class="comp-org">Twin boom drone design · GIKI Swabi</div>
+    </div>
+    <div class="comp-card">
+      <div class="comp-pos"><i class="fas fa-star"></i></div>
+      <div class="comp-name">Student of the Year 2023</div>
+      <div class="comp-org">1st position in FSc Pre-Engineering · BISE Abbottabad</div>
+    </div>
+    <div class="comp-card">
+      <div class="comp-pos"><i class="fas fa-trophy"></i></div>
+      <div class="comp-name">Top Board Position – BISE Abbottabad</div>
+      <div class="comp-org">8th position in Matriculation exams</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--surface)">
+  <div class="section-label">Connect</div>
+  <h2 class="section-title">Get In Touch</h2>
+  <div class="contact-layout">
+    <div>
+      <p class="contact-intro">Open to research collaborations, freelance simulation work, and engineering opportunities. Based in Abbottabad, Khyber Pakhtunkhwa, Pakistan.</p>
+      <div class="contact-links">
+        <a href="tel:+923184068085" class="contact-link">
+          <i class="fas fa-phone"></i>
+          <div><strong>Phone</strong><span>+92 318 4068085</span></div>
+        </a>
+        <a href="mailto:23pwmec5331@uetpeshawar.edu.pk" class="contact-link">
+          <i class="fas fa-envelope"></i>
+          <div><strong>Email</strong><span>23pwmec5331@uetpeshawar.edu.pk</span></div>
+        </a>
+        <a href="https://www.linkedin.com/in/saifali-86305a31a" class="contact-link" target="_blank" rel="noopener">
+          <i class="fab fa-linkedin"></i>
+          <div><strong>LinkedIn</strong><span>linkedin.com/in/saifali-86305a31a</span></div>
+        </a>
+        <a href="https://saif-ali-engineeringihcgfhz.gamma.site" class="contact-link" target="_blank" rel="noopener">
+          <i class="fas fa-globe"></i>
+          <div><strong>Portfolio</strong><span>saif-ali-engineering…gamma.site</span></div>
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="education-block">
+        <div class="edu-school">University of Engineering & Technology Peshawar</div>
+        <div class="edu-degree">Bachelor of Mechanical Engineering</div>
+        <div class="edu-year">Oct 2023 – Aug 2027 · CGPA 3.62</div>
+      </div>
+      <div class="education-block" style="margin-top:1rem">
+        <div class="edu-school">Co-Chair Decor</div>
+        <div class="edu-degree">ASME UET Peshawar Chapter</div>
+        <div class="edu-year">Sep 2025 – Present · E-Fest 2025 & 2026 Organizer</div>
+      </div>
+      <div class="education-block" style="margin-top:1rem">
+        <div class="edu-school">BISE Abbottabad</div>
+        <div class="edu-degree">FSc Pre-Engineering · 2021–2023</div>
+        <div class="edu-year">Student of the Year · 1st Position</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Saif Ali · Mechanical Engineer · Abbottabad, Pakistan</p>
+  <div class="footer-logo">UET PESHAWAR · CLASS OF 2027</div>
+</footer>
+
+<script>
+function toggleNav(){
+  document.getElementById('navLinks').classList.toggle('open');
+}
+function closeNav(){
+  document.getElementById('navLinks').classList.remove('open');
+}
+document.addEventListener('click',function(e){
+  var nav=document.getElementById('navLinks');
+  if(!e.target.closest('.nav') && nav.classList.contains('open')){
+    nav.classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>
